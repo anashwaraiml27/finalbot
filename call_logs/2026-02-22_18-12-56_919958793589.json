@@ -1,0 +1,261 @@
+{
+  "call_metadata": {
+    "phone_number": "+919958793589",
+    "room_name": "call-919958793589",
+    "start_time": "2026-02-22T18:12:56.937127",
+    "end_time": "2026-02-22T18:14:42.331920",
+    "duration_seconds": 105,
+    "total_turns": 17,
+    "avg_response_latency_ms": 853,
+    "latencies_ms": [
+      0,
+      806,
+      753,
+      872,
+      725,
+      748,
+      814,
+      853,
+      754,
+      1239,
+      804,
+      1503,
+      1037,
+      862,
+      962,
+      800,
+      971
+    ]
+  },
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 0,
+      "thinking_ms": 776,
+      "turn_number": 1,
+      "timestamp": "2026-02-22T18:12:58.347647"
+    },
+    {
+      "role": "agent",
+      "text": "नमस्ते सर, मैं TVS मोटर्स से अर्जुन बोल रहा हूँ। आपकी हाल की सर्विस के बारे में एक छोटा सा feedback लेना था। क्या आपके पास दो मिनट हैं?",
+      "response_latency_ms": 0,
+      "thinking_ms": 0,
+      "turn_number": 0,
+      "timestamp": "2026-02-22T18:13:05.611033",
+      "note": "initial_greeting"
+    },
+    {
+      "role": "user",
+      "text": "हाँ बाबा जी",
+      "speech_duration_ms": 653,
+      "timestamp": "2026-02-22T18:13:08.374221"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 806,
+      "thinking_ms": 487,
+      "turn_number": 2,
+      "timestamp": "2026-02-22T18:13:08.869999"
+    },
+    {
+      "role": "user",
+      "text": "ठीक चल रही है।",
+      "speech_duration_ms": 901,
+      "timestamp": "2026-02-22T18:13:16.246440"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 753,
+      "thinking_ms": 504,
+      "turn_number": 3,
+      "timestamp": "2026-02-22T18:13:16.517551"
+    },
+    {
+      "role": "user",
+      "text": "मतलब थोड़ी सी दिक्कत है वैसे। But",
+      "speech_duration_ms": 3403,
+      "timestamp": "2026-02-22T18:13:20.130720"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 872,
+      "thinking_ms": 620,
+      "turn_number": 4,
+      "timestamp": "2026-02-22T18:13:20.484394"
+    },
+    {
+      "role": "user",
+      "text": "Overall ओके है, कोई ऐसे दिक्कत नहीं।",
+      "speech_duration_ms": 2653,
+      "timestamp": "2026-02-22T18:13:23.568309"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 725,
+      "thinking_ms": 474,
+      "turn_number": 5,
+      "timestamp": "2026-02-22T18:13:23.688507"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 748,
+      "thinking_ms": 492,
+      "turn_number": 6,
+      "timestamp": "2026-02-22T18:13:32.558423"
+    },
+    {
+      "role": "user",
+      "text": "क्या बोल रहे हैं sorry?",
+      "speech_duration_ms": 1061,
+      "timestamp": "2026-02-22T18:13:38.911975"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 814,
+      "thinking_ms": 562,
+      "turn_number": 7,
+      "timestamp": "2026-02-22T18:13:39.226954"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 853,
+      "thinking_ms": 601,
+      "turn_number": 8,
+      "timestamp": "2026-02-22T18:13:47.866288"
+    },
+    {
+      "role": "user",
+      "text": "में बांध नहीं दिया मैंने।",
+      "speech_duration_ms": 1313,
+      "timestamp": "2026-02-22T18:13:55.468174"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 754,
+      "thinking_ms": 503,
+      "turn_number": 9,
+      "timestamp": "2026-02-22T18:13:55.817561"
+    },
+    {
+      "role": "user",
+      "text": "आपको गलत सुनाई दी है, 1 नहीं दिया मैंने।",
+      "speech_duration_ms": 1957,
+      "timestamp": "2026-02-22T18:13:57.767742"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 1239,
+      "thinking_ms": 989,
+      "turn_number": 10,
+      "timestamp": "2026-02-22T18:13:58.607838"
+    },
+    {
+      "role": "user",
+      "text": "मैंने बोला कि",
+      "speech_duration_ms": 949,
+      "timestamp": "2026-02-22T18:14:00.598818"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 804,
+      "thinking_ms": 544,
+      "turn_number": 11,
+      "timestamp": "2026-02-22T18:14:01.064280"
+    },
+    {
+      "role": "user",
+      "text": "कुछ दिक्कत थी।",
+      "speech_duration_ms": 1251,
+      "timestamp": "2026-02-22T18:14:02.392556"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 1503,
+      "thinking_ms": 1237,
+      "turn_number": 12,
+      "timestamp": "2026-02-22T18:14:03.414626"
+    },
+    {
+      "role": "user",
+      "text": "number तो मैंने दिया ही नहीं।",
+      "speech_duration_ms": 1343,
+      "timestamp": "2026-02-22T18:14:04.098321"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 1037,
+      "thinking_ms": 776,
+      "turn_number": 13,
+      "timestamp": "2026-02-22T18:14:04.548668"
+    },
+    {
+      "role": "user",
+      "text": "मैं 8 नंबर दूंगा 8।",
+      "speech_duration_ms": 2661,
+      "timestamp": "2026-02-22T18:14:12.922225"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 862,
+      "thinking_ms": 610,
+      "turn_number": 14,
+      "timestamp": "2026-02-22T18:14:13.375631"
+    },
+    {
+      "role": "user",
+      "text": "8",
+      "speech_duration_ms": 1247,
+      "timestamp": "2026-02-22T18:14:24.913476"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 962,
+      "thinking_ms": 708,
+      "turn_number": 15,
+      "timestamp": "2026-02-22T18:14:25.621226"
+    },
+    {
+      "role": "user",
+      "text": "Hmm.",
+      "speech_duration_ms": 654,
+      "timestamp": "2026-02-22T18:14:37.628968"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 800,
+      "thinking_ms": 642,
+      "turn_number": 16,
+      "timestamp": "2026-02-22T18:14:38.056137"
+    },
+    {
+      "role": "user",
+      "text": "Okay.",
+      "speech_duration_ms": 701,
+      "timestamp": "2026-02-22T18:14:39.098602"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 971,
+      "thinking_ms": 714,
+      "turn_number": 17,
+      "timestamp": "2026-02-22T18:14:39.835845"
+    }
+  ]
+}

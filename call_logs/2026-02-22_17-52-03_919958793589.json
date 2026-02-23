@@ -1,0 +1,123 @@
+{
+  "call_metadata": {
+    "phone_number": "+919958793589",
+    "room_name": "call-919958793589",
+    "start_time": "2026-02-22T17:52:03.286020",
+    "end_time": "2026-02-22T17:53:01.229649",
+    "duration_seconds": 58,
+    "total_turns": 7,
+    "avg_response_latency_ms": 1305,
+    "latencies_ms": [
+      0,
+      932,
+      3418,
+      1271,
+      1149,
+      1187,
+      1181
+    ]
+  },
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 0,
+      "thinking_ms": 604,
+      "turn_number": 1,
+      "timestamp": "2026-02-22T17:52:04.556600"
+    },
+    {
+      "role": "agent",
+      "text": "नमस्ते सर, मैं TVS मोटर्स से arjun बोल रहा हूँ। क्या आपके पास दो मिनट हैं?",
+      "response_latency_ms": 0,
+      "thinking_ms": 0,
+      "turn_number": 0,
+      "timestamp": "2026-02-22T17:52:08.454214",
+      "note": "initial_greeting"
+    },
+    {
+      "role": "user",
+      "text": "हाँ जी हाँ जी बताओ",
+      "speech_duration_ms": 750,
+      "timestamp": "2026-02-22T17:52:11.715351"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 932,
+      "thinking_ms": 433,
+      "turn_number": 2,
+      "timestamp": "2026-02-22T17:52:12.158934"
+    },
+    {
+      "role": "user",
+      "text": "नहीं बोलूंगा।",
+      "speech_duration_ms": 750,
+      "timestamp": "2026-02-22T17:52:14.180225"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 3418,
+      "thinking_ms": 169,
+      "turn_number": 3,
+      "timestamp": "2026-02-22T17:52:14.644892"
+    },
+    {
+      "role": "user",
+      "text": "पांच नंबर सेंटेंस है।",
+      "speech_duration_ms": 1452,
+      "timestamp": "2026-02-22T17:52:23.339129"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 1271,
+      "thinking_ms": 750,
+      "turn_number": 4,
+      "timestamp": "2026-02-22T17:52:24.098084"
+    },
+    {
+      "role": "user",
+      "text": "हाँ अपने वातावरण में सुधार करो आपका बहुत पॉलिटिक वातावरण है",
+      "speech_duration_ms": 1400,
+      "timestamp": "2026-02-22T17:52:35.786562"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 1149,
+      "thinking_ms": 628,
+      "turn_number": 5,
+      "timestamp": "2026-02-22T17:52:36.424576"
+    },
+    {
+      "role": "user",
+      "text": "ये चाबी",
+      "speech_duration_ms": 550,
+      "timestamp": "2026-02-22T17:52:37.883073"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 1187,
+      "thinking_ms": 812,
+      "turn_number": 6,
+      "timestamp": "2026-02-22T17:52:38.713515"
+    },
+    {
+      "role": "user",
+      "text": "कौन सी चाबी वाली तुम्हारी सेवा है",
+      "speech_duration_ms": 652,
+      "timestamp": "2026-02-22T17:52:49.258249"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 1181,
+      "thinking_ms": 686,
+      "turn_number": 7,
+      "timestamp": "2026-02-22T17:52:49.957138"
+    }
+  ]
+}

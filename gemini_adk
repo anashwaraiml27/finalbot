@@ -1,0 +1,80 @@
+import asyncio
+import pyaudio
+import os
+from google import genai
+
+# CONFIGURATION
+# Make sure to set your API key in your environment variables or paste it here
+os.environ["GOOGLE_API_KEY"] = ""
+MODEL_ID = "gemini-2.0-flash-exp"  # This model supports real-time native audio
+
+# Audio settings (Gemini Live expects specific formats)
+FORMAT = pyaudio.paInt16
+CHANNELS = 1
+SEND_SAMPLE_RATE = 16000
+RECEIVE_SAMPLE_RATE = 24000
+CHUNK_SIZE = 1024
+
+async def main():
+    client = genai.Client(http_options={"api_version": "v1alpha"})
+    
+    p = pyaudio.PyAudio()
+    
+    # Setup Microphone Input
+    mic_stream = p.open(format=FORMAT, channels=CHANNELS, rate=SEND_SAMPLE_RATE, 
+                        input=True, frames_per_buffer=CHUNK_SIZE)
+    
+    # Setup Speaker Output
+    speaker_stream = p.open(format=FORMAT, channels=CHANNELS, rate=RECEIVE_SAMPLE_RATE, 
+                            output=True, frames_per_buffer=CHUNK_SIZE)
+
+    print("--- Voice Chat Started (Press Ctrl+C to stop) ---")
+    print("Start speaking...")
+
+    # Connect to Gemini Live
+    config = {"response_modalities": ["AUDIO"]}
+    async with client.aio.live.connect(model=MODEL_ID, config=config) as session:
+        
+        # Task 1: Send Audio to Gemini
+        async def send_audio():
+            while True:
+                try:
+                    data = await asyncio.to_thread(mic_stream.read, CHUNK_SIZE, exception_on_overflow=False)
+                    # Send raw audio data directly
+                    await session.send_input({"data": data, "mime_type": "audio/pcm"})
+                except Exception as e:
+                    print(f"Error sending: {e}")
+                    break
+
+        # Task 2: Receive Audio from Gemini
+        async def receive_audio():
+            while True:
+                try:
+                    async for response in session.receive():
+                        # If the model sends audio data, play it
+                        if response.data:
+                            await asyncio.to_thread(speaker_stream.write, response.data)
+                        
+                        # Print text transcript if available (optional)
+                        text = response.text
+                        if text:
+                            print(f"Gemini: {text}", end="\r")
+                except Exception as e:
+                    print(f"Error receiving: {e}")
+                    break
+
+        # Run both tasks concurrently
+        await asyncio.gather(send_audio(), receive_audio())
+
+    # Cleanup
+    mic_stream.stop_stream()
+    mic_stream.close()
+    speaker_stream.stop_stream()
+    speaker_stream.close()
+    p.terminate()
+
+if __name__ == "__main__":
+    try:
+        asyncio.run(main())
+    except KeyboardInterrupt:
+        print("\nChat stopped.")

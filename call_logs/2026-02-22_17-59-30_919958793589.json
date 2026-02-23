@@ -1,0 +1,123 @@
+{
+  "call_metadata": {
+    "phone_number": "+919958793589",
+    "room_name": "call-919958793589",
+    "start_time": "2026-02-22T17:59:30.482605",
+    "end_time": "2026-02-22T18:00:42.712206",
+    "duration_seconds": 72,
+    "total_turns": 7,
+    "avg_response_latency_ms": 7095,
+    "latencies_ms": [
+      0,
+      915,
+      2787,
+      7238,
+      22053,
+      1731,
+      14944
+    ]
+  },
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 0,
+      "thinking_ms": 606,
+      "turn_number": 1,
+      "timestamp": "2026-02-22T17:59:31.904924"
+    },
+    {
+      "role": "agent",
+      "text": "नमस्ते सर, मैं TVS मोटर्स से arjun बोल रहा हूँ। क्या आपके पास दो मिनट हैं?",
+      "response_latency_ms": 0,
+      "thinking_ms": 0,
+      "turn_number": 0,
+      "timestamp": "2026-02-22T17:59:36.464605",
+      "note": "initial_greeting"
+    },
+    {
+      "role": "user",
+      "text": "हां बताओ।",
+      "speech_duration_ms": 1251,
+      "timestamp": "2026-02-22T17:59:40.095457"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 915,
+      "thinking_ms": 425,
+      "turn_number": 2,
+      "timestamp": "2026-02-22T17:59:40.528250"
+    },
+    {
+      "role": "user",
+      "text": "हाँ",
+      "speech_duration_ms": 1251,
+      "timestamp": "2026-02-22T17:59:41.964728"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 2787,
+      "thinking_ms": 138,
+      "turn_number": 3,
+      "timestamp": "2026-02-22T17:59:42.401462"
+    },
+    {
+      "role": "user",
+      "text": "हो गया।",
+      "speech_duration_ms": 1251,
+      "timestamp": "2026-02-22T17:59:46.344859"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 7238,
+      "thinking_ms": 204,
+      "turn_number": 4,
+      "timestamp": "2026-02-22T17:59:46.852926"
+    },
+    {
+      "role": "user",
+      "text": "सर, 2 नंबर देंगे आपको, 2 नंबर।",
+      "speech_duration_ms": 1251,
+      "timestamp": "2026-02-22T18:00:01.144402"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 22053,
+      "thinking_ms": 215,
+      "turn_number": 5,
+      "timestamp": "2026-02-22T18:00:01.666485"
+    },
+    {
+      "role": "user",
+      "text": "मतलब वहां पर बैठने के बंदो को उस time",
+      "speech_duration_ms": 1349,
+      "timestamp": "2026-02-22T18:00:17.155039"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 1731,
+      "thinking_ms": 876,
+      "turn_number": 6,
+      "timestamp": "2026-02-22T18:00:18.342157"
+    },
+    {
+      "role": "user",
+      "text": "ये wrong उसके ऊपर से हम्म गलत किया सर बहुत गलत किया।",
+      "speech_duration_ms": 1349,
+      "timestamp": "2026-02-22T18:00:30.948942"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 14944,
+      "thinking_ms": 597,
+      "turn_number": 7,
+      "timestamp": "2026-02-22T18:00:31.556023"
+    }
+  ]
+}

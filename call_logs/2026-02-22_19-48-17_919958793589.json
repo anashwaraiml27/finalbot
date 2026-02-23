@@ -1,0 +1,123 @@
+{
+  "call_metadata": {
+    "phone_number": "+919958793589",
+    "room_name": "call-919958793589",
+    "start_time": "2026-02-22T19:48:17.860315",
+    "end_time": "2026-02-22T19:49:16.183982",
+    "duration_seconds": 58,
+    "total_turns": 7,
+    "avg_response_latency_ms": 691,
+    "latencies_ms": [
+      0,
+      951,
+      705,
+      860,
+      1299,
+      156,
+      867
+    ]
+  },
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 0,
+      "thinking_ms": 761,
+      "turn_number": 1,
+      "timestamp": "2026-02-22T19:48:20.092085"
+    },
+    {
+      "role": "agent",
+      "text": "नमस्ते सर, मैं TVS मोटर्स से अर्जुन बोल रहा हूँ। आपकी हाल की सर्विस के बारे में एक छोटा सा feedback लेना था। क्या आपके पास दो मिनट हैं?",
+      "response_latency_ms": 0,
+      "thinking_ms": 0,
+      "turn_number": 0,
+      "timestamp": "2026-02-22T19:48:27.630379",
+      "note": "initial_greeting"
+    },
+    {
+      "role": "user",
+      "text": "बताइए सर।",
+      "speech_duration_ms": 749,
+      "timestamp": "2026-02-22T19:48:31.420674"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 951,
+      "thinking_ms": 603,
+      "turn_number": 2,
+      "timestamp": "2026-02-22T19:48:32.040189"
+    },
+    {
+      "role": "user",
+      "text": "ठीक चल रही है",
+      "speech_duration_ms": 2546,
+      "timestamp": "2026-02-22T19:48:41.903427"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 705,
+      "thinking_ms": 491,
+      "turn_number": 3,
+      "timestamp": "2026-02-22T19:48:42.402083"
+    },
+    {
+      "role": "user",
+      "text": "कुछ दिक्कत है आपको भी थी।",
+      "speech_duration_ms": 2696,
+      "timestamp": "2026-02-22T19:48:45.465222"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 860,
+      "thinking_ms": 631,
+      "turn_number": 4,
+      "timestamp": "2026-02-22T19:48:46.107363"
+    },
+    {
+      "role": "user",
+      "text": "हाँ दिक्कत ही दिक्कत है सर",
+      "speech_duration_ms": 1568,
+      "timestamp": "2026-02-22T19:48:54.664310"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 1299,
+      "thinking_ms": 766,
+      "turn_number": 5,
+      "timestamp": "2026-02-22T19:48:55.438041"
+    },
+    {
+      "role": "user",
+      "text": "हाँ",
+      "speech_duration_ms": 0,
+      "timestamp": "2026-02-22T19:49:09.982990"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 156,
+      "thinking_ms": 5,
+      "turn_number": 6,
+      "timestamp": "2026-02-22T19:49:11.195033"
+    },
+    {
+      "role": "user",
+      "text": "इसलिए मेरे को ठीक नहीं गया।",
+      "speech_duration_ms": 1601,
+      "timestamp": "2026-02-22T19:49:13.872825"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 867,
+      "thinking_ms": 704,
+      "turn_number": 7,
+      "timestamp": "2026-02-22T19:49:14.207528"
+    }
+  ]
+}

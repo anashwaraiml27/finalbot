@@ -1,0 +1,108 @@
+{
+  "call_metadata": {
+    "phone_number": "+919958793589",
+    "room_name": "call-919958793589",
+    "start_time": "2026-02-22T18:06:35.105110",
+    "end_time": "2026-02-22T18:08:00.476932",
+    "duration_seconds": 85,
+    "total_turns": 6,
+    "avg_response_latency_ms": 2074,
+    "latencies_ms": [
+      0,
+      828,
+      1290,
+      1280,
+      834,
+      8211
+    ]
+  },
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 0,
+      "thinking_ms": 674,
+      "turn_number": 1,
+      "timestamp": "2026-02-22T18:06:36.617268"
+    },
+    {
+      "role": "agent",
+      "text": "नमस्ते सर, मैं TVS मोटर्स से अर्जुन बोल रहा हूँ। आपकी हाल की सर्विस के बारे में एक छोटा सा feedback लेना था। क्या आपके पास दो मिनट हैं?",
+      "response_latency_ms": 0,
+      "thinking_ms": 0,
+      "turn_number": 0,
+      "timestamp": "2026-02-22T18:06:43.345896",
+      "note": "initial_greeting"
+    },
+    {
+      "role": "user",
+      "text": "क्या बताओ जी?",
+      "speech_duration_ms": 599,
+      "timestamp": "2026-02-22T18:06:46.539633"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 828,
+      "thinking_ms": 548,
+      "turn_number": 2,
+      "timestamp": "2026-02-22T18:06:47.097968"
+    },
+    {
+      "role": "user",
+      "text": "और ठीक चल रही है गाड़ी मतलब इतनी भी ठीक नहीं है",
+      "speech_duration_ms": 3652,
+      "timestamp": "2026-02-22T18:07:01.304980"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 1290,
+      "thinking_ms": 645,
+      "turn_number": 3,
+      "timestamp": "2026-02-22T18:07:01.960715"
+    },
+    {
+      "role": "user",
+      "text": "5 नंबर ठीक रहेंगे मेरे ख्याल से।",
+      "speech_duration_ms": 1700,
+      "timestamp": "2026-02-22T18:07:13.167080"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 1280,
+      "thinking_ms": 673,
+      "turn_number": 4,
+      "timestamp": "2026-02-22T18:07:13.851087"
+    },
+    {
+      "role": "user",
+      "text": "वेटिंग काफी ज्यादा थी।",
+      "speech_duration_ms": 3549,
+      "timestamp": "2026-02-22T18:07:33.887405"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 834,
+      "thinking_ms": 784,
+      "turn_number": 5,
+      "timestamp": "2026-02-22T18:07:36.502724"
+    },
+    {
+      "role": "user",
+      "text": "हाँ",
+      "speech_duration_ms": 1799,
+      "timestamp": "2026-02-22T18:07:43.289514"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 8211,
+      "thinking_ms": 585,
+      "turn_number": 6,
+      "timestamp": "2026-02-22T18:07:43.881046"
+    }
+  ]
+}
