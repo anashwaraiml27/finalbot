@@ -1,0 +1,93 @@
+{
+  "call_metadata": {
+    "phone_number": "+917300993295",
+    "room_name": "room-jcCRh8rpiGoD",
+    "start_time": "2026-02-23T08:04:18.180783",
+    "end_time": "2026-02-23T08:05:11.919215",
+    "duration_seconds": 54,
+    "total_turns": 5,
+    "avg_response_latency_ms": 652,
+    "latencies_ms": [
+      0,
+      1022,
+      687,
+      803,
+      750
+    ]
+  },
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 0,
+      "thinking_ms": 667,
+      "turn_number": 1,
+      "timestamp": "2026-02-23T08:04:20.649752"
+    },
+    {
+      "role": "agent",
+      "text": "नमस्ते सर, मैं TVS मोटर्स से अर्जुन बोल रहा हूँ। आपकी हाल की सर्विस के बारे में एक छोटा सा feedback लेना था। kya hum baat kar sakte hai?",
+      "response_latency_ms": 0,
+      "thinking_ms": 0,
+      "turn_number": 0,
+      "timestamp": "2026-02-23T08:04:28.941323",
+      "note": "initial_greeting"
+    },
+    {
+      "role": "user",
+      "text": "हाँ बताइए",
+      "speech_duration_ms": 900,
+      "timestamp": "2026-02-23T08:04:31.977005"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 1022,
+      "thinking_ms": 541,
+      "turn_number": 2,
+      "timestamp": "2026-02-23T08:04:32.572935"
+    },
+    {
+      "role": "user",
+      "text": "हाँ।",
+      "speech_duration_ms": 698,
+      "timestamp": "2026-02-23T08:04:38.653690"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 687,
+      "thinking_ms": 532,
+      "turn_number": 3,
+      "timestamp": "2026-02-23T08:04:41.629914"
+    },
+    {
+      "role": "user",
+      "text": "मैं ना आपको ना 3 number दूँगा",
+      "speech_duration_ms": 2147,
+      "timestamp": "2026-02-23T08:04:51.180210"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 803,
+      "thinking_ms": 651,
+      "turn_number": 4,
+      "timestamp": "2026-02-23T08:04:51.596270"
+    },
+    {
+      "role": "user",
+      "text": "मैं आपको 3 number दूँगा।",
+      "speech_duration_ms": 1898,
+      "timestamp": "2026-02-23T08:05:01.227160"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 750,
+      "thinking_ms": 599,
+      "turn_number": 5,
+      "timestamp": "2026-02-23T08:05:01.345286"
+    }
+  ]
+}

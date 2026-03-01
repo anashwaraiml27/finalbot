@@ -1,0 +1,24 @@
+{
+  "call_metadata": {
+    "phone_number": "+917300993295",
+    "room_name": "room-fwHJrbFsbwUP",
+    "start_time": "2026-02-23T06:38:30.364329",
+    "end_time": "2026-02-23T06:39:11.510774",
+    "duration_seconds": 41,
+    "total_turns": 1,
+    "avg_response_latency_ms": 0,
+    "latencies_ms": [
+      0
+    ]
+  },
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 0,
+      "thinking_ms": 0,
+      "turn_number": 1,
+      "timestamp": "2026-02-23T06:38:33.388758"
+    }
+  ]
+}

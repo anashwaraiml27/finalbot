@@ -1,0 +1,108 @@
+{
+  "call_metadata": {
+    "phone_number": "+917300993295",
+    "room_name": "room-F9pAxc94cbUH",
+    "start_time": "2026-02-23T05:47:45.971539",
+    "end_time": "2026-02-23T05:49:19.005921",
+    "duration_seconds": 93,
+    "total_turns": 6,
+    "avg_response_latency_ms": 1192,
+    "latencies_ms": [
+      0,
+      904,
+      1343,
+      1357,
+      2328,
+      1217
+    ]
+  },
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 0,
+      "thinking_ms": 590,
+      "turn_number": 1,
+      "timestamp": "2026-02-23T05:47:47.241376"
+    },
+    {
+      "role": "agent",
+      "text": "नमस्ते सर, मैं TVS मोटर्स से अर्जुन बोल रहा हूँ। आपकी हाल की सर्विस के बारे में एक छोटा सा feedback लेना था। kya hum baat kar sakte hai?",
+      "response_latency_ms": 0,
+      "thinking_ms": 0,
+      "turn_number": 0,
+      "timestamp": "2026-02-23T05:47:54.192117",
+      "note": "initial_greeting"
+    },
+    {
+      "role": "user",
+      "text": "हाँ बताइए",
+      "speech_duration_ms": 907,
+      "timestamp": "2026-02-23T05:47:57.296349"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 904,
+      "thinking_ms": 695,
+      "turn_number": 2,
+      "timestamp": "2026-02-23T05:47:58.029509"
+    },
+    {
+      "role": "user",
+      "text": "हाँ हाँ ठीक चल रही है बढ़िया चल रही है",
+      "speech_duration_ms": 2291,
+      "timestamp": "2026-02-23T05:48:09.331837"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 1343,
+      "thinking_ms": 754,
+      "turn_number": 3,
+      "timestamp": "2026-02-23T05:48:10.112081"
+    },
+    {
+      "role": "user",
+      "text": "मैं ना आपको 3 लूँगा।",
+      "speech_duration_ms": 2892,
+      "timestamp": "2026-02-23T05:48:21.444018"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 1357,
+      "thinking_ms": 655,
+      "turn_number": 4,
+      "timestamp": "2026-02-23T05:48:22.123312"
+    },
+    {
+      "role": "user",
+      "text": "हाँ ये सब क्या मतलब मुझे आपकी गाड़ी की मतलब servicing team का behavior बिल्कुल पसंद नहीं आया था",
+      "speech_duration_ms": 5453,
+      "timestamp": "2026-02-23T05:48:37.169312"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 2328,
+      "thinking_ms": 960,
+      "turn_number": 5,
+      "timestamp": "2026-02-23T05:48:38.156182"
+    },
+    {
+      "role": "user",
+      "text": "behavior अच्छा नहीं था वो लोग",
+      "speech_duration_ms": 2373,
+      "timestamp": "2026-02-23T05:49:00.440031"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 1217,
+      "thinking_ms": 790,
+      "turn_number": 6,
+      "timestamp": "2026-02-23T05:49:01.257550"
+    }
+  ]
+}

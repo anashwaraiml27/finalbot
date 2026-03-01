@@ -1,0 +1,39 @@
+{
+  "call_metadata": {
+    "phone_number": "+917300993295",
+    "room_name": "room-kqPmaWigumEY",
+    "start_time": "2026-02-23T06:41:20.364536",
+    "end_time": "2026-02-23T06:42:31.462284",
+    "duration_seconds": 71,
+    "total_turns": 2,
+    "avg_response_latency_ms": 0,
+    "latencies_ms": [
+      0,
+      0
+    ]
+  },
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 0,
+      "thinking_ms": 0,
+      "turn_number": 1,
+      "timestamp": "2026-02-23T06:41:21.725366"
+    },
+    {
+      "role": "user",
+      "text": "हाँ बताइए",
+      "speech_duration_ms": 0,
+      "timestamp": "2026-02-23T06:41:45.497153"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 0,
+      "thinking_ms": 0,
+      "turn_number": 2,
+      "timestamp": "2026-02-23T06:41:46.119121"
+    }
+  ]
+}

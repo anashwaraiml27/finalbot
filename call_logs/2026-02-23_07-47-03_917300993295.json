@@ -1,0 +1,33 @@
+{
+  "call_metadata": {
+    "phone_number": "+917300993295",
+    "room_name": "room-nzTPGVhecJsd",
+    "start_time": "2026-02-23T07:47:03.619009",
+    "end_time": "2026-02-23T07:47:44.892148",
+    "duration_seconds": 41,
+    "total_turns": 1,
+    "avg_response_latency_ms": 0,
+    "latencies_ms": [
+      0
+    ]
+  },
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 0,
+      "thinking_ms": 595,
+      "turn_number": 1,
+      "timestamp": "2026-02-23T07:47:04.879761"
+    },
+    {
+      "role": "agent",
+      "text": "नमस्ते सर, मैं TVS मोटर्स से अर्जुन बोल रहा हूँ। आपकी हाल की सर्विस के बारे में एक छोटा सा feedback लेना था। kya hum baat kar sakte hai?",
+      "response_latency_ms": 0,
+      "thinking_ms": 0,
+      "turn_number": 0,
+      "timestamp": "2026-02-23T07:47:13.374999",
+      "note": "initial_greeting"
+    }
+  ]
+}

@@ -385,9 +385,13 @@ async def entrypoint(ctx: JobContext):
     def on_speech_stopped():
         logger.debug("🛑 input_speech_stopped triggered")
 
-    @session.on("input_transcription_completed")
-    def on_transcription(event):
-        logger.debug(f"📝 Transcription completed: {event}")
+    @session.on("user_input_transcribed")
+    def on_transcription(ev):
+        if ev.is_final:
+            transcript_log.append({
+            "role": "user",
+            "text": ev.transcript,
+            "timestamp": datetime.now().isoformat()})
 
     @session.on("conversation_item_added")
     def handle_conversation(event):

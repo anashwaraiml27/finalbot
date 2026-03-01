@@ -1,0 +1,108 @@
+{
+  "call_metadata": {
+    "phone_number": "+917300993295",
+    "room_name": "room-nkYVL2JjfZaE",
+    "start_time": "2026-02-23T09:44:04.999405",
+    "end_time": "2026-02-23T09:45:08.334362",
+    "duration_seconds": 63,
+    "total_turns": 6,
+    "avg_response_latency_ms": 828,
+    "latencies_ms": [
+      0,
+      646,
+      802,
+      1286,
+      1096,
+      1135
+    ]
+  },
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 0,
+      "thinking_ms": 601,
+      "turn_number": 1,
+      "timestamp": "2026-02-23T09:44:06.612548"
+    },
+    {
+      "role": "agent",
+      "text": "नमस्ते सर, मैं TVS मोटर्स से अर्जुन बोल रहा हूँ। आपकी हाल की सर्विस के बारे में एक छोटा सा feedback लेना था। kya hum baat kar sakte hai?",
+      "response_latency_ms": 0,
+      "thinking_ms": 0,
+      "turn_number": 0,
+      "timestamp": "2026-02-23T09:44:15.553405",
+      "note": "initial_greeting"
+    },
+    {
+      "role": "user",
+      "text": "हाँ बताइए",
+      "speech_duration_ms": 955,
+      "timestamp": "2026-02-23T09:44:17.650185"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 646,
+      "thinking_ms": 468,
+      "turn_number": 2,
+      "timestamp": "2026-02-23T09:44:18.156223"
+    },
+    {
+      "role": "user",
+      "text": "ठीक चल रही है",
+      "speech_duration_ms": 1207,
+      "timestamp": "2026-02-23T09:44:24.872679"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 802,
+      "thinking_ms": 606,
+      "turn_number": 3,
+      "timestamp": "2026-02-23T09:44:25.555370"
+    },
+    {
+      "role": "user",
+      "text": "मैं आपको मैं मैं मैं दूँगा ना मैं 5 दूँगा आपको",
+      "speech_duration_ms": 4548,
+      "timestamp": "2026-02-23T09:44:38.341069"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 1286,
+      "thinking_ms": 960,
+      "turn_number": 4,
+      "timestamp": "2026-02-23T09:44:39.331155"
+    },
+    {
+      "role": "user",
+      "text": "Five rating.",
+      "speech_duration_ms": 1150,
+      "timestamp": "2026-02-23T09:44:40.189277"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 1096,
+      "thinking_ms": 826,
+      "turn_number": 5,
+      "timestamp": "2026-02-23T09:44:41.090824"
+    },
+    {
+      "role": "user",
+      "text": "देखो पहली बात तो आपकी team का behavior बिल्कुल बिल्कुल खराब था।",
+      "speech_duration_ms": 4308,
+      "timestamp": "2026-02-23T09:44:56.341601"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 1135,
+      "thinking_ms": 614,
+      "turn_number": 6,
+      "timestamp": "2026-02-23T09:44:56.988813"
+    }
+  ]
+}

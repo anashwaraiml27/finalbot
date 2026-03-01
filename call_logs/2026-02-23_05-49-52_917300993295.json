@@ -1,0 +1,108 @@
+{
+  "call_metadata": {
+    "phone_number": "+917300993295",
+    "room_name": "room-qQar2FymCcXp",
+    "start_time": "2026-02-23T05:49:52.348488",
+    "end_time": "2026-02-23T05:51:29.771152",
+    "duration_seconds": 97,
+    "total_turns": 6,
+    "avg_response_latency_ms": 1282,
+    "latencies_ms": [
+      0,
+      850,
+      1269,
+      1662,
+      1333,
+      2578
+    ]
+  },
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 0,
+      "thinking_ms": 604,
+      "turn_number": 1,
+      "timestamp": "2026-02-23T05:49:53.575819"
+    },
+    {
+      "role": "agent",
+      "text": "नमस्ते सर, मैं TVS मोटर्स से अर्जुन बोल रहा हूँ। आपकी हाल की सर्विस के बारे में एक छोटा सा feedback लेना था। kya hum baat kar sakte hai?",
+      "response_latency_ms": 0,
+      "thinking_ms": 0,
+      "turn_number": 0,
+      "timestamp": "2026-02-23T05:50:01.231867",
+      "note": "initial_greeting"
+    },
+    {
+      "role": "user",
+      "text": "हाँ बताइए",
+      "speech_duration_ms": 1111,
+      "timestamp": "2026-02-23T05:50:04.336192"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 850,
+      "thinking_ms": 540,
+      "turn_number": 2,
+      "timestamp": "2026-02-23T05:50:04.905698"
+    },
+    {
+      "role": "user",
+      "text": "हाँ हाँ मतलब ठीक चल रही है आपकी गाड़ी",
+      "speech_duration_ms": 2492,
+      "timestamp": "2026-02-23T05:50:15.408801"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 1269,
+      "thinking_ms": 529,
+      "turn_number": 3,
+      "timestamp": "2026-02-23T05:50:15.961931"
+    },
+    {
+      "role": "user",
+      "text": "मैं आपको दूँगा मैं मैं दूँगा आपको 2 number बहुत ख़राब थी मतलब आपकी solution",
+      "speech_duration_ms": 4557,
+      "timestamp": "2026-02-23T05:50:31.724081"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 1662,
+      "thinking_ms": 567,
+      "turn_number": 4,
+      "timestamp": "2026-02-23T05:50:32.314473"
+    },
+    {
+      "role": "user",
+      "text": "खराब थी आपकी service और क्या?",
+      "speech_duration_ms": 1720,
+      "timestamp": "2026-02-23T05:50:48.966102"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 1333,
+      "thinking_ms": 645,
+      "turn_number": 5,
+      "timestamp": "2026-02-23T05:50:49.647081"
+    },
+    {
+      "role": "user",
+      "text": "समय पर काम नहीं हुआ delivery भी बहुत late थी आप लोगों की और मतलब behavior तो है ही था ही खराब उसके अलावा",
+      "speech_duration_ms": 7050,
+      "timestamp": "2026-02-23T05:51:12.476440"
+    },
+    {
+      "role": "agent",
+      "text": "",
+      "response_latency_ms": 2578,
+      "thinking_ms": 967,
+      "turn_number": 6,
+      "timestamp": "2026-02-23T05:51:13.472967"
+    }
+  ]
+}
